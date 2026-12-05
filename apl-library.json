@@ -1,0 +1,20 @@
+{
+  "name": "spgrep",
+  "package": "spgrep",
+  "version": "1.0.0",
+  "title": "مكتبة spgrep — مكتبة spgrep للغة APL للغة APL",
+  "description": "مكتبة spgrep للغة APL. كلمات عربية للغة APL تلف حزمة spgrep.",
+  "entry": "spgrep_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "spgrep"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "spgrep"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-spgrep"
+}
