@@ -3,7 +3,7 @@
  "package": "spgrep",
  "version": "1.0.0",
  "title": "مكتبة spgrep للغة APL",
- "description": "مكتبة spgrep للغة APL. كلمات عربية للغة APL تلف حزمة spgrep.",
+ "description": "تمثيلات زمر التماثل البلوري بأسماء عربية: التمثيلات غير القابلة للاختزال.",
  "entry": "spgrep_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
